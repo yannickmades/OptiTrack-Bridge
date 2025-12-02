@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>optitrack_bridge</name>
+  <version>0.1.0</version>
+  <description>NatNet --> ROS 2 Bridge </description>
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>new_natnet_client</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
